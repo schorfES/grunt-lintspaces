@@ -41,7 +41,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "junitwriter": "^1.0.0",
+    "junitwriter": "^2.0.0",
     "lintspaces": "^3.0.4"
   },
   "keywords": [
